@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yashaswi Sanjel | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1e293b;
+      padding: 1.2rem 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      border-bottom: 1px solid #334155;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 4rem 10%;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      color: #94a3b8;
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 1.5rem auto;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #0f172a;
+      padding: 0.7rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #0284c7;
+      color: #ffffff;
+    }
+
+    h3.section-title {
+      font-size: 1.6rem;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid #38bdf8;
+      padding-left: 0.8rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: #1e293b;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid #334155;
+    }
+
+    .card h4 {
+      color: #38bdf8;
+      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    .info-list {
+      list-style: none;
+      background-color: #1e293b;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid #334155;
+    }
+
+    .info-list li {
+      margin-bottom: 0.8rem;
+      color: #cbd5e1;
+    }
+
+    .info-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-list strong {
+      color: #38bdf8;
+      display: inline-block;
+      width: 130px;
+    }
+
+    .contact-links a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .contact-links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #1e293b;
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+      border-top: 1px solid #334155;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yashaswi.</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hi, I'm <span>Yashaswi Sanjel</span></h2>
+    <p>Welcome to my personal portfolio. I am a student passionate about technology, coding, and sports.</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+  </section>
+
+  <section id="about">
+    <h3 class="section-title">About Me</h3>
+    <ul class="info-list">
+      <li><strong>Full Name:</strong> Yashaswi Sanjel</li>
+      <li><strong>Date of Birth:</strong> July 25, 2007</li>
+      <li><strong>Qualification:</strong> +2 Graduate</li>
+      <li><strong>Interests:</strong> Web Development, Table Tennis, Football</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h3 class="section-title">Education</h3>
+    <div class="card-grid">
+      <div class="card">
+        <h4>Higher Secondary (+2)</h4>
+        <p>Successfully completed +2 level education, building a strong foundation for higher studies in technology.</p>
+      </div>
+      <div class="card">
+        <h4>Secondary Education Examination (SEE)</h4>
+        <p>Successfully passed the SEE board examination.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="interests">
+    <h3 class="section-title">Sports & Hobbies</h3>
+    <div class="card-grid">
+      <div class="card">
+        <h4>🏓 Table Tennis</h4>
+        <p>Enjoy fast-paced rallies, improving reflexes, and playing competitive matches with friends.</p>
+      </div>
+      <div class="card">
+        <h4>⚽ Football</h4>
+        <p>Love playing team football, staying active on the field, and following major tournaments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3 class="section-title">Contact Me</h3>
+    <ul class="info-list contact-links">
+      <li><strong>Phone:</strong> <a href="tel:+9779765024093">+977 9765024093</a></li>
+      <li><strong>Email:</strong> <a href="mailto:sanjelyashaswi51@gmail.com">sanjelyashaswi51@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Yashaswi Sanjel. Built with HTML & CSS.</p>
+  </footer>
+
+</body>
+</html>
